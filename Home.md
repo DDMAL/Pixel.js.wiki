@@ -1,5 +1,5 @@
 
-# ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ 
+# ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■
 
 Description
 ------------- 
@@ -35,4 +35,4 @@ $ ./pixel.sh
 This will install the dependencies, build and run Diva with the pixel plugin instantiated. 
 - By the end of the script, You might get a JSHint error. This is okay, Diva should be running on ```http://localhost:9001/``` 
 - You can now start using Pixel by pressing on the pixel plugin icon on top of a page (black square)
-# ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ 
+# ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■
