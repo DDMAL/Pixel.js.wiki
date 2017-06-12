@@ -25,12 +25,14 @@ Can be selected by the the keyboard key `R`.
 
 Erase
 -----------
-The erase tool draws a path and is implemented in a similar way to the brush tool, except clears out the path instead of filling it.
+The erase tool draws a path and is implemented in a similar way to the brush tool, except clears out the path instead of filling it. On mouse down, the path taken by the mouse will be subtracted from the drawn elements on the selected layer. 
 
 Can be selected by the keyboard key `E`.
 
 Grab
 -----------
+The grab tool allows the user to drag the elements in the viewport to scroll them in any direction. Hold down the left mouse button to move the layers in the desired direction. 
+
 Can be selected by the keyboard key `G`.
 
 Magic Wand
