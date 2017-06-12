@@ -6,6 +6,7 @@
     * [[Toolbox|Pixel.js Tools]]
     * [[Keyboard Shortcuts]]
     * [[Layer Functionalities]]
+    * [[Import Options]]
     * [[Export Options]]
 * Code Documentation
     * [[Developing Pixel.js]]
