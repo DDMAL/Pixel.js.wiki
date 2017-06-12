@@ -1,0 +1,27 @@
+Opacity Control
+-------------
+Each layer's opacity can be controlled through a slider. In order to access the sliders, click on the triangle before each layer name. The sliders go from low opacity to high opacity (left to right). Click and drag the slider in order to control the opacity. When doing so, the opacity level of the layer is shown in real-time.  
+
+It is possible to hide a slider by clicking on its respective layer's triangle again.
+
+Order Priority
+------------
+The displayed layers represent layer priority. The higher the layer is placed on the stack, the higher it is on the z-index. In other words, layers at the top hide lower layers.   
+
+Re-ordering by Drag and Drop
+------------
+When selecting a layer by mouse click, it is also possible to hold the selected layer and drag it to a desired layer position. This change in layer ordering will also change the layer priority of painted paths on the viewport.  
+
+When dropping, it is recommended to drop the layer directly on another layer instead of in between two layers. The dragged layer will automatically be placed above the drop location if moving upwards, or below the drop location if moving downwards.
+
+### Drag and Drop Functionality Logic
+
+Take the initial condition in which layers are ordered 1 to 5, from the bottom to the top.
+It is important to note that dragging and dropping `Layer 1` onto `Layer 3`, for example, will not swap both layers. Instead, it will place `Layer 1` above `Layer 3`. On the other hand, when dragging `Layer 3` on top of `Layer 1`, `Layer 3` will be placed *below* `Layer 1`.  
+
+Changing layer order does not affect the Undo and Redo functions. They only keep track of the acts of painting on the viewport. 
+
+Renaming Layers
+------------
+Double-clicking a layer's name allows you to edit it. Note that the keyboard shortcuts to select specific layers do not change when the name changes. 
+When you are done editing the selected layer's name, it is mandatory to press `enter` to exit and save the layer name. 
