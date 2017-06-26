@@ -4,6 +4,11 @@ Each layer's opacity can be controlled through a slider. In order to access the 
 
 It is possible to hide a slider by clicking on its respective layer's triangle again.
 
+### Turning Layers On/Off
+The round button is used to turn layers on and off on click. Turning a layer off is not equivalent to turning the opacity level of the layer to `0`. When a layer is off, even when it is selected, it will not be possible to paint on it. Painted elements on a deactivated layer will not appear even when opacity is turned up. When painting on minimum opacity `0`, it is possible to view what has been painted by modifying the opacity.
+
+Turning off a layer simply hides it from view, so any previously painted paths will reappear when the layer is turned back on. 
+
 Order Priority
 ------------
 The displayed layers represent layer priority. The higher the layer is placed on the stack, the higher it is on the z-index. In other words, layers at the top hide lower layers.   
