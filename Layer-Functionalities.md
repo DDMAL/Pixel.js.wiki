@@ -24,7 +24,7 @@ When dropping, it is recommended to drop the layer directly on another layer ins
 Take the initial condition in which layers are ordered 1 to 5, from the bottom to the top.
 It is important to note that dragging and dropping `Layer 1` onto `Layer 3`, for example, will not swap both layers. Instead, it will place `Layer 1` above `Layer 3`. On the other hand, when dragging `Layer 3` on top of `Layer 1`, `Layer 3` will be placed *below* `Layer 1`.  
 
-Changing layer order does not affect the Undo and Redo functions. They only keep track of the acts of painting on the viewport. 
+Changing the layer order is not logged as an action. In other words, the Undo and Redo functions will not be able to revert layer order changes. The two functions only keep track of the acts of painting on the page. 
 
 Renaming Layers
 ------------
