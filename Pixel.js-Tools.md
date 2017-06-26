@@ -39,7 +39,7 @@ Magic Wand
 -----------
 To be implemented.
 
-Smart Selection
+Quick Select
 -----------
 To be implemented. 
 
