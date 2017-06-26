@@ -62,6 +62,10 @@ Press `G` to select.
 
 Press `R` to select.
 
+### Select
+
+Press `S` to select.
+
 ## Undo and Redo
 
 For MacOS users:
@@ -72,6 +76,6 @@ Press `cmd` + `shift` + `Z` to redo.
 
 ## Zoom
 
-Diva.js only allows 6 levels of zoom. In order to have a more precise control of pixel selection, it is encouraged to use browser zoom. 
+Diva.js only allows 6 levels of zoom. In order to have a more precise control of pixel selection, it is possible to use browser zoom. 
 For MacOS, use `cmd` + `+` to zoom in and `cmd` + `-` to zoom out.
 
