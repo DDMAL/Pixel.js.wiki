@@ -25,7 +25,7 @@ Several keyboard shortcuts have been implemented in order to allow an intuitive 
  
 ## Layer Switching
 
-In order to change the currently selected layer, it is possible to simply press on the number of the layer. Layers 1 to 5 can be selected by keys `1` to `5` on the keyboard, respectively.  
+In order to change the currently selected layer, it is possible to simply press on the number of the layer. Layers 1 to 9 can be selected by keys `1` to `9` on the keyboard, respectively.  
   
 It is also possible to switch layers while painting a line in order to navigate and paint on different layers without lifting a brush stroke. On undo, the whole length of the brush stroke will be removed on all layers it has painted on.
 
