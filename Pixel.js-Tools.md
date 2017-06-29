@@ -12,8 +12,15 @@ The following is a list of available tools:
 
 Brush
 -----------
+### Painting on layers
 The brush tool is a circle brush that allows you to freely draw on a layer. The brush slider allows you to modify the brush size. The mouse paints on click (mouse down) and stops painting on release.
-The implementation of the brush tool stores each stroke as a path, linking points within a path together. An action is determined by dragging between a mouse button down and mouse button up. Every separate action is stored separately as an individual path. The paths are stored in cache and thus can all be undone and redone, as desired.
+
+The implementation of the brush tool stores each stroke as a path, linking points within a path together. An action is determined by dragging between a mouse button down and mouse button up. Every separate action is stored separately as an individual path. The paths are stored in an array and thus can all be undone and redone, as desired.
+
+### Adjusting brush size
+There are two ways to adjust the size of the brush. It is possible to control it through the brush size slider below the layers view. It is also possible to control it through right click.  
+ 
+While painting, on browser zoom, the brush size slider can be out of view. Pixel's brush tool allows you to change its brush size on right mouse button press and drag. In order to grow the brush size this way, press the right mouse button and drag right to grow the size and left to shrink the brush size. 
 
 Can be selected by the keyboard key `B`.
 
