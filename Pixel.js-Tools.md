@@ -19,8 +19,10 @@ Can be selected by the keyboard key `B`.
 
 Rectangle
 -----------
+### Painting a rectangle
 When pressing down on the `shift` key, the rectangle option draws squares onto layers. Without `shift`, it allows you to draw rectangles in whichever size you desire within the Diva viewport. When dragging with mouse button down, a preview rectangle will be visible and will only paint and append itself to the layer when the mouse button is released.
 
+### Clearing a rectangular area
 On right mouse button press and drag, a "subtracting rectangle" is drawn. This rectangle subtracts all paint that is drawn within it. A preview is also shown when clicking and dragging. Once the right mouse button is released, the drawn subtracting rectangle is appended to the layer. It is possible to remove it with the Undo button.
 
 Can be selected by the the keyboard key `R`.
