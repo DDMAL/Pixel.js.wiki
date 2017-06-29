@@ -12,3 +12,5 @@ The Pixel.js plugin can be switched off by clicking the icon again.
 
 On reactivation, Pixel.js will remember the edits and changes made in the last editing session as long as the browser's cache is not cleared.
 
+Currently, Pixel.js only allows editing of one page at a time. If a document with multiple pages is loaded on the Diva.js renderer, then only the page on which Pixel.js is activated will react to the plugin's functionalities.
+
