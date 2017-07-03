@@ -28,5 +28,14 @@ Changing the layer order is not logged as an action. In other words, the Undo an
 
 Renaming Layers
 ------------
-Double-clicking a layer's name allows you to edit it. Note that the keyboard shortcuts to select specific layers do not change when the name changes. 
-When you are done editing the selected layer's name, it is mandatory to press `enter` to exit and save the layer name. 
+Here are the steps to follow in order to rename a layer:
+1. Select the layer you wish to change.
+2. Double-click the selected layer to activate edit-mode.
+3. Triple-click the text to select the whole layer name or double-click a word to select the specific word.
+4. Change the layer's name.
+5. Press the `return` key in order to exit edit-mode for that layer. 
+
+When you are done editing the selected layer's name, it is mandatory to press `enter`/`return` to exit edit mode and save the layer name. If the return key is not pressed, the layer's new name will not be remembered. It will return to its old name after a layer order change, for example.
+  
+Note that the keyboard number shortcuts to select specific layers do not change when the name changes. 
+For example, if Layer 1 is renamed to "Layer 4" and Layer 4 is renamed to "Layer 1" then the hotkey `1` will select the layer named "Layer 4."
