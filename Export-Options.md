@@ -5,7 +5,7 @@ There are three possible export options. The final export size for all three exp
 ### On small brush size
 If there are painted lines from a selected brush size that is smaller than a pixel, the export will grow the thickness of the brush stroke into the size of a full pixel for the corresponding zoom level. It is recommended to export on zoom level 6 in order to export the maximum amount of detail from the layers.
 
-Note: `Export as PNG` does not run into the above issue as it directly fetches the brush data without going through a matrix mapping algorithm.
+Note: `Export as Highlights PNG` does not run into the above issue as it directly fetches the brush data without going through a matrix mapping algorithm.
 
 Export as Matrix
 -------------
@@ -27,10 +27,10 @@ In recent versions, download links for each layer will appear and it will be pos
 
 Export as Image Data PNG
 -------------
-PNG "Data" refers to the actual background image rendered on the `Diva.js` canvas. While `Export as PNG` exports the brush strokes and shapes themselves into `.png` files, `Export as PNG Data` takes the painted paths and shapes, and exports those selected portions of the background image. This results in an export of the actual parts of manuscripts highlighted by each layer as separate `.png` files on transparent background.  
+The "Image Data" refers to the actual background image rendered on the `Diva.js` canvas. While `Export as Highlights PNG` exports the brush strokes and shapes themselves into `.png` files, `Export as Image Data PNG` takes the painted paths and shapes, and exports those selected portions of the background image. This results in an export of the actual parts of manuscripts highlighted by each layer as separate `.png` files on transparent background.  
 During export, a preview will be rendered on the export screen of all exported `.png` files stacked onto each other.
 
-Here is a cropped side-by-side comparison of `Export as PNG` and `Export as PNG Data`:  
+Here is a cropped side-by-side comparison of `Export as Highlights PNG` and `Export as Image Data PNG`:  
 
 ![](http://i.imgur.com/klmaCvN.png)
 ![](http://i.imgur.com/pTqI8m0.png)
