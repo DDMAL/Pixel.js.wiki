@@ -20,12 +20,12 @@ Within the `.csv` file, each blank pixel (background) is identified as 0 and eac
 > 00002
 > ```
 
-Export as PNG
+Export as Highlights PNG
 -------------
 This option downloads each layer individually. A project with 5 layers would mean 5 downloaded `.png` files. On download, layer priority does not matter, as all data painted on each layer will be exported. The `.png` files contain the coloured paths and shapes of a specified layer, with their respective opacities, on a transparent background.
 In recent versions, download links for each layer will appear and it will be possible to select specific layers to download.
 
-Export as PNG Data
+Export as Image Data PNG
 -------------
 PNG "Data" refers to the actual background image rendered on the `Diva.js` canvas. While `Export as PNG` exports the brush strokes and shapes themselves into `.png` files, `Export as PNG Data` takes the painted paths and shapes, and exports those selected portions of the background image. This results in an export of the actual parts of manuscripts highlighted by each layer as separate `.png` files on transparent background.  
 During export, a preview will be rendered on the export screen of all exported `.png` files stacked onto each other.
