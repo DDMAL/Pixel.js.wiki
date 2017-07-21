@@ -31,14 +31,8 @@ Renaming Layers
 Here are the steps to follow in order to rename a layer:
 1. Select the layer you wish to change.
 2. Double-click the selected layer to activate edit-mode.
-3. Triple-click the text to select the whole layer name or double-click a word to select the specific word.
-4. Change the layer's name.
-5. Press the `return` key in order to exit edit-mode for that layer. 
-
-### Mandatory Return Key
-When you are done editing the selected layer's name, it is mandatory to press `enter`/`return` to exit edit mode and save the layer name. If the return key is not pressed, the layer's new name will not be remembered. It will return to its old name after a layer order change, for example.  
- 
-In edit-mode a few of pixel's functionalities are turned off as to not affect the name-change. Pressing on `return` to exit the edit-mode re-enables all these functionalities. The aforementioned functionalities, amongst others, include keyboard hotkeys and layer re-ordering "drag-and-drop" capacities.
+3. Change the layer's name.
+4. Press the `return` key or click outside of the layer in order to exit edit-mode for that layer. 
 
 ### Layer Number Hotkeys
 Note that the keyboard number shortcuts to select specific layers do not change when the name changes. 
