@@ -1,4 +1,4 @@
-![](http://i.imgur.com/jtxoK3R.png)
+![](http://i.imgur.com/8LycyBH.png)
 
 Description
 ------------- 
