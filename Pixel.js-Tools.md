@@ -6,8 +6,6 @@ The following is a list of available tools:
 - [Rectangle](#rectangle)
 - [Erase](#erase)
 - [Grab](#grab)
-- [Magic Wand](#magic-wand)
-- [Smart Selection](#smart-selection)
 - [Lasso](#lasso)
 
 Brush
@@ -45,14 +43,6 @@ Grab
 The grab tool allows the user to drag the elements in the viewport to scroll them in any direction. Hold down the left mouse button to move the layers in the desired direction. 
 
 Can be selected by the keyboard key `G`.
-
-Magic Wand
------------
-To be implemented.
-
-Quick Select
------------
-To be implemented. 
 
 Lasso
 -----------
