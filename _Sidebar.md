@@ -10,8 +10,8 @@
     * [[Export Options]]
 * Code Documentation
     * [[Developing Pixel.js]]
+        * [[Branches & Style]]
         * [[Code Organization]]
-        * [[Events System]]
     * [[Public Methods]]
     * [[Settings]]
     * [[Private Functions]]
