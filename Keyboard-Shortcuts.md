@@ -3,8 +3,10 @@
 <ol>
 <li><a href="#layers">Layers</a></li>
 <ol>
+    <li><a href="#layer-creating-&-deleting">Creating & Deleting</a></li>
     <li><a href="#layer-switching">Layer Switching</a></li>
     <li><a href="#layer-muting-&-hiding">Muting & Hiding</a></li>
+    <li><a href="#layer-order-priority">Order Priority</a></li>
 </ol>
 <li><a href="#shift-key">Shift Key Features</a></li>
 <ol>
@@ -28,6 +30,12 @@
 Several keyboard shortcuts have been implemented in order to allow an intuitive and rapid way to navigate all of Pixel.js' functionalities. The following glossary lists the currently available ones in alphabetic order.
  
 ## Layers
+
+### Layer Creating & Deleting
+
+**Create** a new layer by pressing `ctrl` + `N`.  
+**Delete** a selected layer by pressing on the layer number hotkey to select it and then pressing `cmd`/`ctrl` + `backspace`.
+
 ### Layer Switching
 
 In order to change the currently selected layer, it is possible to simply press on the number of the layer. Layers 1 to 9 can be selected by keys `1` to `9` on the keyboard, respectively.  
@@ -39,6 +47,13 @@ It is also possible to switch layers while painting a line in order to navigate 
 Hiding a layer means temporarily removing a layer from view. This is done by holding down the `H` key. When the key is released the layer will be visible once again.
 
 In order to turn a layer off, it is possible to press `M` and the layer will toggle between its activated state (on) and its deactivated state (off).
+
+### Layer Order Priority
+
+It is possible to move a selected layer up and down through keyboard shortcuts only.  
+  
+Select a layer and **move it up** by pressing the `]` key.  
+Select a layer and **move it down** by pressing the `[` key.  
 
 ## Shift Key
 
