@@ -4,7 +4,7 @@
 <li><a href="#layers">Layers</a></li>
 <ol>
     <li><a href="#layer-creating-&-deleting">Creating & Deleting</a></li>
-    <li><a href="#layer-switching">Layer Switching</a></li>
+    <li><a href="#layer-selection">Layer Selecting</a></li>
     <li><a href="#layer-muting-&-hiding">Muting & Hiding</a></li>
     <li><a href="#layer-order-priority">Order Priority</a></li>
 </ol>
@@ -27,7 +27,7 @@
 
 # Glossary
 
-Several keyboard shortcuts have been implemented in order to allow an intuitive and rapid way to navigate all of Pixel.js' functionalities. The following glossary lists the currently available ones in alphabetic order.
+Several keyboard shortcuts have been implemented in order to allow an intuitive and rapid way to navigate all of Pixel.js' functionalities. The following glossary lists the currently available ones in alphabetical order.
  
 ## Layers
 
@@ -36,9 +36,9 @@ Several keyboard shortcuts have been implemented in order to allow an intuitive 
 **Create** a new layer by pressing `ctrl` + `N`.  
 **Delete** a selected layer by pressing on the layer number hotkey to select it and then pressing `cmd`/`ctrl` + `backspace`.
 
-### Layer Switching
+### Layer Selection
 
-In order to change the currently selected layer, it is possible to simply press on the number of the layer. Layers 1 to 9 can be selected by keys `1` to `9` on the keyboard, respectively.  
+In order to select a specific layer, it is possible to simply press on the number ID of the layer. Layers 1 to 9 can be selected by keys `1` to `9` on the keyboard, respectively.  
   
 It is also possible to switch layers while painting a line in order to navigate and paint on different layers without lifting a brush stroke. On undo, the whole length of the brush stroke will be removed on all layers it has painted on.
 
