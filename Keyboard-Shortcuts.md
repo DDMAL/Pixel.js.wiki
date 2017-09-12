@@ -30,11 +30,11 @@
 
 Several keyboard shortcuts have been implemented in order to allow an intuitive and rapid way to navigate all of Pixel.js' functionalities. The following glossary lists the currently available ones in alphabetical order.
 
-# General
+## General
 
-Press `F` to turn on and off the fullscreen function.
-Press `K` to view the list of hotkeys directly in Pixel.js.
-Press `T` to open the Tutorial.
+Press `F` to turn on and off the fullscreen function.  
+Press `K` to view the list of hotkeys directly in Pixel.js.  
+Press `T` to open the Tutorial.  
  
 ## Layers
 
