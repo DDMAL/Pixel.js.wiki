@@ -6,11 +6,32 @@ Pixel.js, pronounced "Pixel-jazzz" [/ˈpɪksəl-d͡ʒæz/], is a Diva.js plugin 
 
 Start Using Pixel.js!
 -------------
-Install Diva, instantiate the Pixel.js plugin and start using Pixel.js by clicking the black square icon at the top of each Diva.js page.  
+Pixel.js' performance depends on your browser's resources. It is recommended to use Google Chrome, as it currently provides the smoothest Pixel.js experience. 
+
+### Accessing Pixel.js
+Currently, Pixel.js is running on the dev-server and can be accessed, as a user, with a McGill University VPN on `http://132.206.14.203/`.  
+
+If you wish to run Pixel.js locally, you may consult the steps [here](https://github.com/DDMAL/Pixel.js/wiki/Installation).  
+
+### Activating Pixel.js
+To start using Pixel.js, navigate to the page you wish to edit and click on the black square icon at the top of the selected page. 
+![](https://media.giphy.com/media/aL9oQ0f1sDIpq/giphy.gif)  
+Currently, Pixel.js only allows editing of one page at a time. If a document with multiple pages is loaded on the Diva.js renderer, then only the page on which Pixel.js is activated will react to the plugin's functionalities. If you activate Pixel.js on the wrong page, you will have to refresh the page and start over. 
 
 The Pixel.js plugin can be switched off by clicking the icon again.  
 
 On reactivation, Pixel.js will remember the edits and changes made in the last editing session as long as the browser's cache is not cleared.
 
-Currently, Pixel.js only allows editing of one page at a time. If a document with multiple pages is loaded on the Diva.js renderer, then only the page on which Pixel.js is activated will react to the plugin's functionalities.
+### Accessing the Toolbox
+It is recommended that you turn on your browser's scroll bars in order to navigate to the toolbox more easily.  
+Since the Toolbox is located at the bottom of the Diva.js viewport, it may be difficult to scroll down to the Toolbox without dragging the scroll bar itself depending on the dimensions of your monitor. 
+ 
+**MacOS Users**  
+To turn on the scroll bars, click on the Apple menu at the top-left of the screen and select `System Preferences` in the drop-down menu. Select the first icon titled `General Preferences`. Find the section named `Show scroll bars` and select `Always`.
 
+How To Use Pixel.js
+-------------
+We have built a tutorial that allows you to familiarize yourself with the Pixel.js environment. The tutorial walks you through the basic Pixel.js functionalities and shows you how to use each tool inside the toolbox.   
+Please follow the instructions here: [Tutorial](https://github.com/DDMAL/Pixel.js/wiki/How-to-use-Pixel.js).  
+  
+You may open Pixel.js on another page to try it with the tutorial. 
