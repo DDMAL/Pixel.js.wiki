@@ -2,7 +2,7 @@
 * Getting Started
     * [[Diva.js]]
     * [[Installation]]
-* How to use Pixel.js
+* [[How to use Pixel.js]]
     * [[Toolbox|Pixel.js Tools]]
     * [[Keyboard Shortcuts]]
     * [[Layer Functionalities]]
