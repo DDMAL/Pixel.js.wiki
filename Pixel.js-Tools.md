@@ -6,6 +6,7 @@ The following is a list of available tools:
 - [Rectangle](#rectangle)
 - [Erase](#erase)
 - [Grab](#grab)
+- [Select](#select)
 - [Lasso](#lasso)
 
 Brush
@@ -43,6 +44,13 @@ Grab
 The grab tool allows the user to drag the elements in the viewport to scroll them in any direction. Hold down the left mouse button to move the layers in the desired direction. 
 
 Can be selected by the keyboard key `G`.
+
+Select
+-----------
+The select tool allows users to select a rectangular area of pixels. The selected area can then be copied (`Ctrl`/`Cmd` + `C`) or cut (`Ctrl`/`Cmd` + `X`) from the layer on which the area has been selected. You can then select another layer and that area can then be pasted (`Ctrl`/`Cmd` + `V`) onto the newly selected layer.  
+
+This tool is particularly useful for correcting mis-classified pixels.  
+Can be selected by the keyboard key `S`.
 
 Lasso
 -----------
