@@ -16,7 +16,7 @@ Now, click on the download button.
 ![](https://i.imgur.com/CXIsK1a.png)  
 
 ## Navigating Diva.js
-Scroll through the Salzinnes manuscript until you see the page with the code QA L-3 R. It should be the 5th page.  
+Scroll through the Salzinnes manuscript until you see the page with the code QA L-3 R. It should be the 5th page. This is the page we will edit in this tutorial.  
 ![](https://i.imgur.com/NKXjdzV.png)  
 
 ## Activate Pixel.js
