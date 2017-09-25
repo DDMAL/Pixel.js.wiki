@@ -34,16 +34,30 @@ Notice how the mouse is positioned in the following .gif:
 ![](https://thumbs.gfycat.com/ForcefulFantasticEmu-size_restricted.gif)
 
 ## Uploading Layers to Edit
+Each layer in Pixel.js represents a category, such as notes or staff lines. When images are uploaded onto a layer, all active pixels in the image will be converted into a single colour.  
+In this tutorial, we will upload 3 image files onto 3 separate layers.  
+
 ### Create the right amount of layers
-The more layers there are, the more demanding Pixel.js becomes to the browser and depending on your browser's speed, Pixel.js' performance may drop as more layers are created. For this reason, it is recommended to only create layers that are needed.  
+The more layers there are, the more demanding Pixel.js becomes to the browser. Depending on your browser's speed, Pixel.js' performance may drop as more layers are created. For this reason, it is recommended to only create layers that are needed.  
   
 For the purpose of this tutorial, create 2 more layers for a total of 3 layers.  
-This can be done by pressing on the `Create New Layer` button or by pressing the keys `ctrl` + `N`.  
+This can be done by pressing on the `Create New Layer` button or by pressing the keys `ctrl` + `N`.   
+
 ![](https://media.giphy.com/media/rBiuWy5YUsIow/giphy.gif)
 
 ### Import Image Files
+Select the layer you would like to import the image into and press on `Import Image`. Navigate to the directory in which you have downloaded the 3 files from the pre-tutorial sub-section and select a file to import.  
 
+Repeat the same steps for the two remaining layers until all 3 files have been uploaded onto Pixel.js, each on a separate layer.
+![](https://media.giphy.com/media/Qy4u6oHru8OpG/giphy.gif)
+
+Note: the colours on your screen may be different from the colours in the .gif.
 ### Rename Layers 
+Once the images are uploaded onto their respective layer, you may want to rename the layers to reflect the category they now represent. In order to do so, double-click on a layer and type in the new layer name.  
+Press `Enter` or click outside the layers to save the layer name.  
+![](https://media.giphy.com/media/LRxzQa1ogqKAw/giphy.gif)
+
+
 
 
 
