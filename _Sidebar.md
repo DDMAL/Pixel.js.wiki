@@ -6,7 +6,7 @@
     * [[Import Options]]
     * [[Export Options]]
 * Start Contributing
-    * [[Diva.js]]
+    * [[Diva.js|Diva.js in the Context of Pixel.js]]
     * [[Installation]]
     * [[Developing Pixel.js]]
         * [[Branches & Style]]
