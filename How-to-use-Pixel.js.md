@@ -6,7 +6,7 @@ For development guidance, visit the [Developer's Guide](https://github.com/DDMAL
 If you do decide to follow this tutorial, **you must not skip any steps** as each sub-section depends on the completion of the previous sub-section. 
 
 ## Pre-Tutorial Preparation
-In this Tutorial, we will use 3 example PNG files that each contain either notes, staff lines, or text. We will upload them onto Pixel.js and we will correct a few mis-classified pixels on the manuscript Salzinnes, CDN-Hsmu M2149.L4.  
+In this Tutorial, we will use 3 example PNG files that each contain either notes, staff lines, or text. We will upload them onto Pixel.js and we will correct a few mis-classified pixels on the manuscript Salzinnes, CDN-Hsmu M2149.L4. These 3 PNG files are the output of [Calvo's machine learning pixel classification algorithm](https://github.com/DDMAL/Calvo-classifier).  
 Make sure that when Diva.js is loaded, the Salzinnes manuscript is rendered on the page. The title should be displayed at the top center of the page.
   
 Before continuing, be sure to download the three PNG files we will use: [PNG Files](https://github.com/DDMAL/Pixel.js/tree/master/Salzinnes%20test).  
@@ -57,7 +57,41 @@ Once the images are uploaded onto their respective layer, you may want to rename
 Press `Enter` or click outside the layers to save the layer name.  
 ![](https://media.giphy.com/media/LRxzQa1ogqKAw/giphy.gif)
 
+## Change Layer Opacity
+You may want the colours to be more opaque or the background to be less visible. To do so, click on the triangle found on the left of each layer in the toolbox in order to show the layer options. Once the opacity slider is displayed, you can click on the triangle again to hide it.  
+![](https://media.giphy.com/media/94EtnDoG2yNAQ/giphy.gif)
 
+Once you find an opacity level that you are comfortable with, you are ready to start correcting the misclassified pixels.  
+
+## Correct Misclassified Pixels
+### Explore the Page
+**Zooming**  
+Use the zooming buttons at the top left above the viewport to zoom into the page. The greater the zoom, the greater the precision as details will be more easily seen. Diva.js currently limits zooming to 6 levels. For an even greater zoom, you may choose to use browser zoom. Press on `ctrl`/`cmd` + `+` to zoom in and `ctrl`/`cmd` + `-` to zoom out.  
+  
+**Grab Tool**  
+Once you are zoomed in, press on `G` to select the grab tool (you can also choose to click on the grab tool in the toolbox). Now, you can click and drag anywhere on the manuscript to move around.  
+  
+Find a spot on the manuscript that has a few misclassified pixels to start working. 
+As you can see below, some notes have blue pixels while they are supposed to be on the red layer. The algorithm clearly made a mistake. To correct it, you would have to remove the misclassified pixels from the blue layer and add them to the red layer since only the red layer should contain pixels that represent notes/glyphs.  
+  
+![](https://media.giphy.com/media/hcLjZ9dFHOKDm/giphy.gif)
+
+Note: the colours on your screen are most likely different. This is fine. You can still complete this tutorial.
+
+### Re-classify pixels
+The select tool (press `S` to select the select tool) allows you to re-classify pixels from one layer to another.  
+First, select the layer that contains the mis-classified pixels. In this case, the Text layer has pixels that need to be moved to the Glyphs layer. This situation means you should select the Text layer. Click on the layer to select it, or press on its hotkey, in this case, `1`. The hotkeys can be found by hovering the mouse over the layer and waiting for a small message to appear.  
+ 
+Now, simply press the left mouse button anywhere on the manuscript and drag to create the rectangular selection area. Release the mouse button to finalize the selection. You want to select the area that contains the misclassified pixels.  
+You can now cut the pixels out of the selected area by pressing `ctrl`/`cmd` + `X`.  
+Now, select the layer you want to paste the pixels to. In this case, it is the Glyphs layer (hotkey: `2`).  
+Press on `ctrl`/`cmd` + `V` to paste the pixels to the newly selected layer.  
+
+The results should look similar to this:  
+![](https://media.giphy.com/media/ruMD98axGjdyE/giphy.gif)
+
+### Adding & Removing Pixels
+To be continued.
 
 
 
