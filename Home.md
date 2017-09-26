@@ -31,7 +31,7 @@ To turn on the scroll bars, click on the Apple menu at the top-left of the scree
 
 How To Use Pixel.js
 -------------
-We have built a tutorial that allows you to familiarize yourself with the Pixel.js environment. The tutorial walks you through the basic Pixel.js functionalities and shows you how to use each tool inside the toolbox.   
+We have written a tutorial that allows you to familiarize yourself with the Pixel.js environment. The tutorial walks you through the basic Pixel.js functionalities and shows you how to use each tool inside the toolbox.   
 Please follow the instructions here: [Tutorial](https://github.com/DDMAL/Pixel.js/wiki/How-to-use-Pixel.js).  
   
 You may open Pixel.js on another page to try it with the tutorial. 
