@@ -17,4 +17,3 @@
     * [[The Painting Process]]
 * [[FAQ]]
 * [[Release Notes|https://github.com/DDMAL/pixel.js/releases]]
-    * [[Legacy|Legacy Release Notes]]
