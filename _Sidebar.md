@@ -5,6 +5,9 @@
     * [[Layer Functionalities]]
     * [[Import Options]]
     * [[Export Options]]
+* Pixel.js as a Rodan Job
+    * [[The Rodan Workflow]]
+    * [[Running a Pixel.js Job]]
 * Start Contributing
     * [[Diva.js|Diva.js in the Context of Pixel.js]]
     * [[Installation]]
