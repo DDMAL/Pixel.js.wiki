@@ -1,14 +1,13 @@
 * [[Home]]
-* Getting Started
-    * [[Diva.js]]
-    * [[Installation]]
 * [[How to use Pixel.js]]
     * [[Toolbox|Pixel.js Tools]]
     * [[Keyboard Shortcuts]]
     * [[Layer Functionalities]]
     * [[Import Options]]
     * [[Export Options]]
-* Code Documentation
+* Start Contributing
+    * [[Diva.js]]
+    * [[Installation]]
     * [[Developing Pixel.js]]
         * [[Branches & Style]]
         * [[Code Organization]]
@@ -17,6 +16,5 @@
     * [[Private Functions]]
     * [[The Painting Process]]
 * [[FAQ]]
-* [[How to Contribute|Pixel.js Development]]
 * [[Release Notes|https://github.com/DDMAL/pixel.js/releases]]
     * [[Legacy|Legacy Release Notes]]
