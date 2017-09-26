@@ -1,4 +1,6 @@
-In order to use Pixel.js, it is mandatory to first install Diva.js version 6.0.  
+While it is possible to use Pixel.js on the dev-server, it is also possible to install Pixel.js and use it locally. These installation instructions are primarily for developers who wish to contribute to Pixel.js.   
+
+It is mandatory to first install Diva.js version 6.0.  
 [Quick Start](#Quick-Start) allows you to start using Pixel.js through a script. If you want to install the dependencies on your own, the [Alternative Start](#Alternative-Start) will guide you through the necessary steps with Homebrew.
 
 ### Quick Start
