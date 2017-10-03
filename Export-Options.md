@@ -1,6 +1,6 @@
 General Information
 --------------
-There are three possible export options. The final export size for all three export options is based on the zoom level on which you are on when choosing to export. All three export options download files directly into your default download folder on click. 
+There are three possible export options. The final export size for all three export options is based on the zoom level on which you are on when choosing to export. Export as PNG reveals a list of layers to download directly into your default download folder on click. The other two options take much longer to export and will export all layers of the project. 
 
 ### On small brush size
 If there are painted lines from a selected brush size that is smaller than a pixel, the export will grow the thickness of the brush stroke into the size of a full pixel for the corresponding zoom level. It is recommended to export on zoom level 6 in order to export the maximum amount of detail from the layers.
