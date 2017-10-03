@@ -97,19 +97,38 @@ The third option is using the rectangle tool.
 For a detailed description of how these tools work, consult the [Tools Page](https://github.com/DDMAL/Pixel.js/wiki/Pixel.js-Tools).
 
 **5.3.1. Fix obvious mistakes**  
-Use the rectangle tool's left and right mouse button presses to add and remove pixels to large regions containing missing or extra pixels. [...]  
+Use the rectangle tool's left and right mouse button presses to add and remove pixels to large regions containing missing or extra pixels.  
+![](https://media.giphy.com/media/i497rUNYB8t32/giphy.gif)   
 
 **5.3.2. Fill in detailed missing pixels**  
-Use the brush tool to fill in missing pixels. [...]  
+Use the brush tool to fill in missing pixels. Control the size of the brush that you want by holding down the right mouse button on the manuscript page and dragging right and left. The left mouse button paints.  
+![](https://media.giphy.com/media/NhvALG9MhGYta/giphy.gif)  
 
 **5.3.3. Remove pixels in tricky areas**  
-Use the erase tool with the brush tool to trace an accurate contour of tricky glyphs.
+Use the erase tool with the brush tool to trace an accurate contour of tricky glyphs or text.  
 
 **5.3.4. Straight lines**  
-Want to draw a straight line? Want to draw a perfect square?  
-Try pressing the shift key and using the rectangle, brush and erase tools. See what happens! 
+For painting straight lines and perfect squares, try pressing the shift key and using the rectangle, brush and erase tools. See what happens!  
+![](https://media.giphy.com/media/t74TeR1gd9aaA/giphy.gif)  
 
-[To be continued.]
+## Step 6. Playing with layers
+### 6.1. Re-order layers  
+Click and drag on layers to drop them over other layers. The layers respect top-down priority.  
+The hotkeys to bring a selected layer up is `ctrl`/`cmd` + `]`.  
+To bring a selected layer down, use `ctrl`/`cmd` + `[`.
+![](https://media.giphy.com/media/DImPhyGZ3OltC/giphy.gif)  
 
+### 6.2. Turn Layers On and Off
+You can mute (press <kbd>m</kbd> to toggle on/off) or hide (hold <kbd>h</kbd> to turn off, release to turn on) layers if you only wish to see certain layers on the screen.  
+![](https://media.giphy.com/media/BhVXr7ONVdStq/giphy.gif)
 
+## Step 7. Save your work!
+### Export Layers
+Once you are ready to save your work, you can select one of the three export options. For details on the difference between each export option, please consult this page: [Export Options](https://github.com/DDMAL/Pixel.js/wiki/Export-Options).  
+  
+In this tutorial, we are only interested by the `Export as PNG` button. 
+
+### Unfinished Work
+You may want to continue working on your current project at a later time.  To do so, you may export the layers of your choice to then re-import them into pixel and continue working.    
+Make sure you remember where the exported files are located!
 
