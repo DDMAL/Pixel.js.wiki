@@ -7,7 +7,7 @@ If there are painted lines from a selected brush size that is smaller than a pix
 
 Note: `Export as Highlights PNG` does not run into the above issue as it directly fetches the brush data without going through a matrix mapping algorithm.
 
-Export as Matrix
+Export as CSV
 -------------
 Matrix export downloads `.csv` files with table dimensions (height and width) of the specified page at the selected zoom level. Matrix export does not download each layer separately. Regardless of the number of layers a pixel project has, the matrix will only display what the viewer sees, combining all layers into one `.csv` file. Layer priority matters, as a higher layer on the hierarchy will hide the lower layer's data and that information will be lost on matrix export.
 
@@ -20,7 +20,7 @@ Within the `.csv` file, each blank pixel (background) is identified as 0 and eac
 > 00002
 > ```
 
-Export as Highlights PNG
+Export as PNG
 -------------
 This option downloads each layer individually. A project with 5 layers would mean 5 downloaded `.png` files. On download, layer priority does not matter, as all data painted on each layer will be exported. The `.png` files contain the coloured paths and shapes of a specified layer, with their respective opacities, on a transparent background.
 In recent versions, download links for each layer will appear and it will be possible to select specific layers to download.
