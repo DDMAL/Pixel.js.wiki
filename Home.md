@@ -9,7 +9,7 @@ Start Using Pixel.js!
 Pixel.js' performance depends on your browser's resources. It is recommended to use Google Chrome, as it currently provides the smoothest Pixel.js experience. 
 
 ### Accessing Pixel.js
-Currently, Pixel.js is running on the dev-server and can be accessed, as a user, with a McGill University VPN on `http://132.206.14.203/`.  
+Currently, a demo instance of Pixel.js is running on Github pages. It can be reached at `https://ddmal.github.io/Pixel.js/`.  
 
 If you wish to run Pixel.js locally, you may consult the steps [here](https://github.com/DDMAL/Pixel.js/wiki/Installation).  
 
