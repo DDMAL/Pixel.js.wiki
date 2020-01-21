@@ -122,7 +122,7 @@ To bring a selected layer down, use `ctrl`/`cmd` + `[`.
 
 ### 6.2. Turn Layers On and Off
 You can mute (press <kbd>m</kbd> to toggle on/off) or hide (hold <kbd>h</kbd> to turn off, release to turn on) layers if you only wish to see certain layers on the screen.  
-![](./assets/12.gif)
+![](./assets/12_layers_on_off.gif)
 
 ## Step 7. Save your work!
 ### Export Layers
